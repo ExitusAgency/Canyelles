@@ -86,8 +86,9 @@
                         Viu la passió pel pàdel a les millors instal·lacions a l'aire lliure de Canyelles.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <button onclick="window.location.href='reserva_pista.html'"
-                            class="bg-primary text-background-dark px-8 py-4 rounded-xl font-extrabold text-lg hover:scale-105 transition-transform">
+                        <button onclick="document.getElementById('bookingModal').classList.remove('hidden')"
+                            class="bg-primary hover:bg-primary/90 text-background-dark px-8 py-4 rounded-xl font-extrabold text-lg hover:scale-105 transition-transform flex items-center justify-center gap-2">
+                            <span class="material-symbols-outlined">api</span>
                             Reservar pista
                         </button>
                         <button
@@ -344,6 +345,30 @@
                 </div>
             </div>
         </footer>
+    </div>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal"
+        class="fixed inset-0 z-50 hidden bg-slate-900/80 backdrop-blur-sm items-center justify-center p-4 flex">
+        <div
+            class="bg-white dark:bg-slate-900 w-full max-w-5xl h-[85vh] rounded-3xl overflow-hidden shadow-2xl relative flex flex-col">
+            <div
+                class="p-4 flex justify-between items-center bg-slate-100 dark:bg-slate-800 border-b border-slate-200 dark:border-slate-700">
+                <div class="flex items-center gap-3">
+                    <span class="material-symbols-outlined text-primary">calendar_month</span>
+                    <h3 class="font-extrabold text-xl text-slate-800 dark:text-white tracking-tight">Reservar Pista -
+                        Click & Padel</h3>
+                </div>
+                <button onclick="document.getElementById('bookingModal').classList.add('hidden')"
+                    class="p-2 hover:bg-slate-200 dark:hover:bg-slate-700 bg-white dark:bg-slate-900 shadow-sm rounded-full transition-colors text-slate-600 dark:text-slate-300">
+                    <span class="material-symbols-outlined">close</span>
+                </button>
+            </div>
+            <div class="flex-grow w-full h-full relative bg-slate-50 dark:bg-slate-950">
+                <iframe src="https://reservas.clickandpadel.com/web/engine/padel/index.php"
+                    class="absolute inset-0 w-full h-full border-0" title="Reserva de pistes"></iframe>
+            </div>
+        </div>
     </div>
 </body>
 
