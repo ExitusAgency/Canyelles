@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+
+<html lang="ca">
+
+<head>
+    <link rel="icon" href="imago_complex_esportiu.png" />
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Complex Esportiu Canyelles</title>
+    <!-- Lexend Font -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Tailwind CSS v3 -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandGreen: '#80f20d',
+                        brandDark: '#1a1a1a',
+                    },
+                    fontFamily: {
+                        sans: ['Lexend', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style data-purpose="custom-layout">
+        /* Ensure the hero split takes full height and behaves well on different screens */
+        .hero-split {
+            height: 100vh;
+            display: flex;
+        }
+
+        .hero-panel {
+            position: relative;
+            flex: 1;
+            height: 100%;
+            overflow: hidden;
+            transition: flex 0.5s ease;
+        }
+
+        /* Subtle hover effect to emphasize choice */
+        .hero-panel:hover {
+            flex: 1.05;
+        }
+
+        .overlay-gradient {
+            background: linear-gradient(to bottom, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.7));
+        }
+    </style>
+</head>
+
+<body class="bg-white text-brandDark antialiased font-sans">
+    <!-- BEGIN: MainHeader -->
+    <header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-8 py-6 bg-transparent"
+        data-purpose="sticky-navigation">
+        <div class="w-1/4">
+            <!-- Empty space to balance the header -->
+        </div>
+        <div class="w-2/4 text-center">
+            <h1 class="text-white text-xl md:text-2xl font-bold tracking-tight uppercase">
+                Complex Esportiu Canyelles
+            </h1>
+        </div>
+        <div class="w-1/4 flex justify-end">
+            <a class="bg-brandGreen text-brandDark px-6 py-2 rounded-full font-semibold text-sm hover:bg-white transition-colors duration-300"
+                data-purpose="user-access-button" href="acces_usuari.html">
+                Accés Soci
+            </a>
+        </div>
+    </header>
+    <!-- END: MainHeader -->
+    <!-- BEGIN: HeroSection -->
+    <main>
+        <section class="hero-split" id="hero">
+            <!-- Pàdel Canyelles Side -->
+            <div onclick="window.location.href='detall_padel.html'" class="hero-panel group cursor-pointer"
+                data-purpose="padel-hero-trigger">
+                <img alt="Padel courts" class="absolute inset-0 w-full h-full object-cover"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAytaJOElghbkpmp_fVPAHC2EVzLKTGSkZhCuPEd0nPeeHK8jLE1rDefMeruDXoI3r0xqDgR6TjeUUQ9KmNnwcReN1iyedoyuALxn66UsFSySQO7v5vuYns9NluLNjEdNeJH45JxoTovuaKkNfaCXL8ch3HlLRfyIylnsbBFlpQMGqlcy1qTa8PxL9zYMzJfBBA-i3azpBFrG9VZ6VLINoex9qTfS8bg6phewSXDTMWTtTtCPIIvDLcNDKUkxfz8s4_k6Obg2Pr0gc" />
+                <div
+                    class="absolute inset-0 overlay-gradient flex flex-col items-center justify-center text-white px-6">
+                    <h2 class="text-4xl md:text-6xl font-bold mb-6">Pàdel Canyelles</h2>
+                    <a onclick="event.stopPropagation()"
+                        class="border-2 border-brandGreen bg-brandGreen/10 backdrop-blur-sm text-white px-8 py-4 rounded-md font-bold text-lg hover:bg-brandGreen hover:text-brandDark transition-all duration-300"
+                        href="reserva_pista.html">
+                        Reservar pista
+                    </a>
+                </div>
+            </div>
+            <!-- Gimnàs Municipal Side -->
+            <div onclick="window.location.href='detall_gimnas.html'" class="hero-panel group cursor-pointer"
+                data-purpose="gym-hero-trigger">
+                <img alt="Gym interior" class="absolute inset-0 w-full h-full object-cover"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEUr2QlvC0ojL1TSIY8Co3gklib6Y-GYiNTCho7gVTDyKkGdjBAedU2nkwnlV_3dqI-LAsCnO8vqWoMEwgI0HQM3-wBKqHbSuYIpq3TSkqRjuI19GpQ6SYh8BKR_eYPqweHeHHk39A4QE_yh6w1jO040SVqHH-L1fqi2Z1ZO7cxdOrVPrIJyE9Ju4RZ0EtA7UEWIp1a3ALj5xgsxrtnaitRCGIo6G2uLpkbXa4VZnJQpWdK2L6B31vkPj62OFItpjPTLpAz9cI6RAL" />
+                <div
+                    class="absolute inset-0 overlay-gradient flex flex-col items-center justify-center text-white px-6">
+                    <h2 class="text-4xl md:text-6xl font-bold mb-6">Gimnàs Municipal</h2>
+                    <a onclick="event.stopPropagation()"
+                        class="border-2 border-brandGreen bg-brandGreen/10 backdrop-blur-sm text-white px-8 py-4 rounded-md font-bold text-lg hover:bg-brandGreen hover:text-brandDark transition-all duration-300"
+                        href="horaris_gimnas.html">
+                        Reservar classe
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!-- END: HeroSection -->
+        <!-- BEGIN: PadelDescription -->
+        <section class="py-24 px-8 md:px-24 bg-white" data-purpose="padel-services-info" id="padel-details">
+            <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-16">
+                <div class="w-full md:w-1/2">
+                    <img src="Logo pàdel Canyelles_2.png" alt="Logo Pàdel Canyelles" class="h-20 w-auto mb-4" />
+                    <h3 class="text-brandGreen font-bold tracking-widest uppercase mb-2">Pàdel Canyelles</h3>
+                    <h2 class="text-4xl md:text-5xl font-bold text-brandDark mb-8">Passió per l'esport a l'aire lliure.
+                    </h2>
+                    <p class="text-lg text-gray-600 leading-relaxed mb-8">
+                        Gaudeix de les millors instal·lacions per a la pràctica del pàdel. El nostre complex ofereix un
+                        entorn immillorable per millorar el teu nivell o simplement divertir-te amb amics.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3">
+                            <span class="w-6 h-6 bg-brandGreen rounded-full flex items-center justify-center">
+                                <svg class="w-4 h-4 text-brandDark" fill="currentColor" viewbox="0 0 20 20">
+                                    <path
+                                        d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z">
+                                    </path>
+                                </svg>
+                            </span>
+                            <span class="font-semibold">3 Pistes panoràmiques outdoor d'última generació</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="w-6 h-6 bg-brandGreen rounded-full flex items-center justify-center">
+                                <svg class="w-4 h-4 text-brandDark" fill="currentColor" viewbox="0 0 20 20">
+                                    <path
+                                        d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z">
+                                    </path>
+                                </svg>
+                            </span>
+                            <span class="font-semibold">Escola de pàdel per a totes les edats</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="w-6 h-6 bg-brandGreen rounded-full flex items-center justify-center">
+                                <svg class="w-4 h-4 text-brandDark" fill="currentColor" viewbox="0 0 20 20">
+                                    <path
+                                        d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z">
+                                    </path>
+                                </svg>
+                            </span>
+                            <span class="font-semibold">Tornejos i lligues socials durant tot l'any</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="w-full md:w-1/2">
+                    <div class="rounded-2xl overflow-hidden shadow-2xl">
+                        <img alt="Padel Service Image" class="w-full h-auto" src="imatge_padel_imago.png" />
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- END: PadelDescription -->
+        <!-- BEGIN: GymDescription -->
+        <section class="py-24 px-8 md:px-24 bg-gray-50" data-purpose="gym-services-info" id="gym-details">
+            <div class="max-w-6xl mx-auto flex flex-col md:flex-row-reverse items-center gap-16">
+                <div class="w-full md:w-1/2">
+                    <img src="logo_gimnas_municipal.png" alt="Logo Gimnàs Municipal" class="h-40 md:h-48 w-auto mb-4" />
+                    <h3 class="text-brandGreen font-bold tracking-widest uppercase mb-2">Gimnàs Municipal</h3>
+                    <h2 class="text-4xl md:text-5xl font-bold text-brandDark mb-8">El teu centre de benestar i salut.
+                    </h2>
+                    <p class="text-lg text-gray-600 leading-relaxed mb-8">
+                        Un espai modern equipat amb tecnologia de fitness avançada i un equip de professionals disposats
+                        a ajudar-te a assolir els teus objectius.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div class="p-6 bg-white rounded-xl shadow-sm border-l-4 border-brandGreen">
+                            <h4 class="font-bold text-xl mb-2">Sala Fitness</h4>
+                            <p class="text-sm text-gray-500">Maquinària cardiovascular i de musculació d'última
+                                generació.</p>
+                        </div>
+                        <div class="p-6 bg-white rounded-xl shadow-sm border-l-4 border-brandGreen">
+                            <h4 class="font-bold text-xl mb-2">Classes Dirigides</h4>
+                            <p class="text-sm text-gray-500">Zumba, Pilates, Ioga, HIIT i molt més cada setmana.</p>
+                        </div>
+                        <div class="p-6 bg-white rounded-xl shadow-sm border-l-4 border-brandGreen">
+                            <h4 class="font-bold text-xl mb-2">Arts Marcials</h4>
+                            <p class="text-sm text-gray-500">Secció especialitzada per a nens i adults.</p>
+                        </div>
+                        <div class="p-6 bg-white rounded-xl shadow-sm border-l-4 border-brandGreen">
+                            <h4 class="font-bold text-xl mb-2">Assessorament</h4>
+                            <p class="text-sm text-gray-500">Entrenaments personalitzats segons les teves necessitats.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2">
+                    <div class="rounded-2xl overflow-hidden shadow-2xl">
+                        <img alt="Gym Service Image" class="w-full h-auto" src="gimnas_classe.png" />
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- END: GymDescription -->
+    </main>
+    <!-- BEGIN: Footer -->
+    <footer class="bg-brandDark text-white py-12 px-8" data-purpose="main-footer">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div>
+                <h2 class="text-2xl font-bold mb-2">Complex Esportiu Canyelles</h2>
+                <p class="text-gray-400">Transformant el benestar de la nostra comunitat.</p>
+            </div>
+            <div class="flex gap-8 text-sm font-medium uppercase tracking-wider">
+                <a class="hover:text-brandGreen transition-colors" href="#">Inici</a>
+                <a class="hover:text-brandGreen transition-colors" href="#padel-details">Pàdel</a>
+                <a class="hover:text-brandGreen transition-colors" href="#gym-details">Gimnàs</a>
+                <a class="hover:text-brandGreen transition-colors" href="#">Contacte</a>
+            </div>
+            <div class="text-sm text-gray-500">
+                © 2026 Complex Esportiu Canyelles. Tots els drets reservats.
+            </div>
+        </div>
+    </footer>
+    <!-- END: Footer -->
+    <script data-purpose="header-scroll-logic">
+        // Add background to header on scroll
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('bg-brandDark/90', 'backdrop-blur-md', 'py-4');
+                header.classList.remove('bg-transparent', 'py-6');
+            } else {
+                header.classList.remove('bg-brandDark/90', 'backdrop-blur-md', 'py-4');
+                header.classList.add('bg-transparent', 'py-6');
+            }
+        });
+    </script>
+</body>
+
+</html>

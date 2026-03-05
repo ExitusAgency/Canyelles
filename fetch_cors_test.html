@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CORS Test</title>
+</head>
+<body>
+<h1>CORS Error Log Test</h1>
+<div id="output"></div>
+<script>
+async function runTest() {
+    const url = "https://corsproxy.io/?url=https%3A%2F%2Fdocs.google.com%2Fspreadsheets%2Fd%2Fe%2F2PACX-1vTqvnSOMr-Dg4bKv2AnORvwNNtNTBZVZGdJwrbW3I5WpJdXqjZc52mO1_9JmIx4O9iPlD38lb_R1P80%2Fpub%3Foutput%3Dcsv";
+    const out = document.getElementById("output");
+    try {
+        const response = await fetch(url);
+        const text = await response.text();
+        out.innerHTML = "SUCCESS. Length: " + text.length + "<br><pre>" + text.substring(0, 100) + "</pre>";
+    } catch(e) {
+        out.innerHTML = "ERROR: " + e.message;
+    }
+}
+runTest();
+</script>
+</body>
+</html>

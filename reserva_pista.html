@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+
+<html lang="ca">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Reserva de Pistes - Canyelles Esportiu</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#94c021",
+                        "brand-blue": "#2e2882",
+                        "brand-blue-secondary": "#1870b8",
+                        "background-light": "#f7f8f5",
+                        "background-dark": "#0f121a",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Lexend', sans-serif;
+        }
+
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+    <!-- Header Section -->
+    <header
+        class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+        <div class="max-w-5xl mx-auto px-4 h-20 flex items-center justify-between">
+            <div class="flex-shrink-0">
+                <a class="flex items-center group hover:opacity-80 transition-opacity" href="detall_padel.html">
+                    <img alt="Pàdel Canyelles Logo" class="h-[62px] w-auto" src="Logo pàdel Canyelles_2.png" />
+                </a>
+            </div>
+
+            <div class="flex justify-end items-center">
+                <button onclick="window.location.href='acces_usuari.html'"
+                    class="text-slate-900 dark:text-slate-100 px-4 py-2.5 rounded-lg font-semibold text-sm transition-all hover:bg-slate-100 dark:hover:bg-slate-800 flex items-center gap-2">
+                    <span class="material-symbols-outlined text-lg">person</span>
+                    Accés Soci
+                </button>
+
+                <button onclick="history.back()"
+                    class="flex items-center justify-center rounded-lg h-10 w-10 bg-slate-200 dark:bg-slate-800 text-slate-900 dark:text-slate-100 transition-all hover:bg-brand-blue/20 ml-2">
+                    <span class="material-symbols-outlined">arrow_back</span>
+                </button>
+            </div>
+        </div>
+    </header>
+    <main class="max-w-5xl mx-auto px-4 py-8">
+        <!-- Page Title -->
+        <div class="mb-8">
+            <h2 class="text-3xl font-bold mb-2" style="">Reserva la teva pista</h2>
+            <p class="text-slate-500 dark:text-slate-400" style="">Complex Esportiu Municipal de Canyelles</p>
+        </div>
+        <!-- Day Selector -->
+        <section class="mb-8">
+            <h3 class="text-sm font-semibold uppercase tracking-wider text-slate-400 mb-4" style="">Selecciona el dia
+            </h3>
+            <div class="flex gap-3 overflow-x-auto scrollbar-hide pb-2">
+                <button
+                    class="flex flex-col items-center justify-center min-w-[70px] h-24 rounded-2xl bg-primary text-white shadow-lg shadow-primary/30"
+                    style="">
+                    <span class="text-xs font-medium opacity-70" style="">DL</span>
+                    <span class="text-2xl font-bold" style="">12</span>
+                </button>
+                <button
+                    class="flex flex-col items-center justify-center min-w-[70px] h-24 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-brand-blue-secondary transition-colors"
+                    style="">
+                    <span class="text-xs font-medium text-slate-500" style="">DT</span>
+                    <span class="text-2xl font-bold" style="">13</span>
+                </button>
+                <button
+                    class="flex flex-col items-center justify-center min-w-[70px] h-24 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-brand-blue-secondary transition-colors"
+                    style="">
+                    <span class="text-xs font-medium text-slate-500" style="">DC</span>
+                    <span class="text-2xl font-bold" style="">14</span>
+                </button>
+                <button
+                    class="flex flex-col items-center justify-center min-w-[70px] h-24 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-brand-blue-secondary transition-colors"
+                    style="">
+                    <span class="text-xs font-medium text-slate-500" style="">DJ</span>
+                    <span class="text-2xl font-bold" style="">15</span>
+                </button>
+                <button
+                    class="flex flex-col items-center justify-center min-w-[70px] h-24 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-brand-blue-secondary transition-colors"
+                    style="">
+                    <span class="text-xs font-medium text-slate-500" style="">DV</span>
+                    <span class="text-2xl font-bold" style="">16</span>
+                </button>
+                <button
+                    class="flex flex-col items-center justify-center min-w-[70px] h-24 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-brand-blue-secondary transition-colors"
+                    style="">
+                    <span class="text-xs font-medium text-slate-500" style="">DS</span>
+                    <span class="text-2xl font-bold" style="">17</span>
+                </button>
+                <button
+                    class="flex flex-col items-center justify-center min-w-[70px] h-24 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-brand-blue-secondary transition-colors"
+                    style="">
+                    <span class="text-xs font-medium text-slate-500" style="">DG</span>
+                    <span class="text-2xl font-bold" style="">18</span>
+                </button>
+            </div>
+        </section>
+        <!-- Court Selector & Grid -->
+        <section
+            class="bg-white dark:bg-slate-800 rounded-3xl p-6 shadow-sm border border-slate-100 dark:border-slate-700">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-8">
+                <div class="flex p-1 bg-background-light dark:bg-background-dark rounded-xl w-fit">
+                    <button class="px-6 py-2 rounded-lg bg-white dark:bg-slate-800 shadow-sm text-sm font-semibold"
+                        style="">Pista 1</button>
+                    <button class="px-6 py-2 rounded-lg text-sm font-semibold text-slate-500 hover:text-slate-900"
+                        style="">Pista 2</button>
+                    <button class="px-6 py-2 rounded-lg text-sm font-semibold text-slate-500 hover:text-slate-900"
+                        style="">Pista 3</button>
+                </div>
+                <div class="flex gap-4 text-xs font-medium">
+                    <div class="flex items-center gap-1.5">
+                        <span class="w-3 h-3 rounded-full bg-primary/20 border border-primary"></span>
+                        <span class="" style="">Lliure</span>
+                    </div>
+                    <div class="flex items-center gap-1.5">
+                        <span class="w-3 h-3 rounded-full bg-slate-200 dark:bg-slate-600"></span>
+                        <span class="" style="">Reservat</span>
+                    </div>
+                    <div class="flex items-center gap-1.5">
+                        <span class="w-3 h-3 rounded-full bg-amber-400"></span>
+                        <span class="" style="">Classe</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Time Grid -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3">
+                <!-- Morning -->
+                <button
+                    class="flex flex-col p-4 rounded-2xl bg-primary/5 border border-primary/30 text-left hover:bg-primary/10 transition-colors group"
+                    style="">
+                    <span class="text-sm font-bold" style="">08:00 - 09:30</span>
+                    <span class="text-[10px] uppercase tracking-wider font-semibold text-primary/80"
+                        style="">Disponible</span>
+                </button>
+                <button
+                    class="flex flex-col p-4 rounded-2xl bg-slate-100 dark:bg-slate-700 opacity-50 cursor-not-allowed text-left"
+                    style="">
+                    <span class="text-sm font-bold text-slate-400" style="">09:30 - 11:00</span>
+                    <span class="text-[10px] uppercase tracking-wider font-semibold text-slate-400"
+                        style="">Ocupat</span>
+                </button>
+                <button
+                    class="flex flex-col p-4 rounded-2xl bg-brand-blue-secondary/10 border border-brand-blue-secondary text-left"
+                    style=""><span class="text-sm font-bold text-brand-blue">11:00 - 12:30</span><span
+                        class="text-[10px] uppercase tracking-wider font-semibold text-brand-blue-secondary">Escola
+                        Pàdel</span></button>
+                <button
+                    class="flex flex-col p-4 rounded-2xl bg-primary/5 border border-primary/30 text-left hover:bg-primary/10 transition-colors group"
+                    style="">
+                    <span class="text-sm font-bold" style="">12:30 - 14:00</span>
+                    <span class="text-[10px] uppercase tracking-wider font-semibold text-primary/80"
+                        style="">Disponible</span>
+                </button>
+                <!-- Afternoon -->
+                <button
+                    class="flex flex-col p-4 rounded-2xl bg-primary/5 border border-primary/30 text-left hover:bg-primary/10 transition-colors group"
+                    style="">
+                    <span class="text-sm font-bold" style="">14:00 - 15:30</span>
+                    <span class="text-[10px] uppercase tracking-wider font-semibold text-primary/80"
+                        style="">Disponible</span>
+                </button>
+                <button
+                    class="flex flex-col p-4 rounded-2xl bg-slate-100 dark:bg-slate-700 opacity-50 cursor-not-allowed text-left"
+                    style="">
+                    <span class="text-sm font-bold text-slate-400" style="">15:30 - 17:00</span>
+                    <span class="text-[10px] uppercase tracking-wider font-semibold text-slate-400"
+                        style="">Ocupat</span>
+                </button>
+                <button
+                    class="flex flex-col p-4 rounded-2xl bg-primary ring-4 ring-primary/30 border border-primary text-white text-left"
+                    style="">
+                    <span class="text-sm font-extrabold" style="">17:00 - 18:30</span>
+                    <span class="text-[10px] uppercase tracking-wider font-bold opacity-70" style="">Seleccionat</span>
+                </button>
+                <button
+                    class="flex flex-col p-4 rounded-2xl bg-primary/5 border border-primary/30 text-left hover:bg-primary/10 transition-colors group"
+                    style="">
+                    <span class="text-sm font-bold" style="">18:30 - 20:00</span>
+                    <span class="text-[10px] uppercase tracking-wider font-semibold text-primary/80"
+                        style="">Disponible</span>
+                </button>
+                <button
+                    class="flex flex-col p-4 rounded-2xl bg-primary/5 border border-primary/30 text-left hover:bg-primary/10 transition-colors group"
+                    style="">
+                    <span class="text-sm font-bold" style="">20:00 - 21:30</span>
+                    <span class="text-[10px] uppercase tracking-wider font-semibold text-primary/80"
+                        style="">Disponible</span>
+                </button>
+                <button
+                    class="flex flex-col p-4 rounded-2xl bg-primary/5 border border-primary/30 text-left hover:bg-primary/10 transition-colors group"
+                    style="">
+                    <span class="text-sm font-bold" style="">21:30 - 23:00</span>
+                    <span class="text-[10px] uppercase tracking-wider font-semibold text-primary/80"
+                        style="">Disponible</span>
+                </button>
+            </div>
+            <!-- Booking Summary & Button -->
+            <div
+                class="mt-12 flex flex-col md:flex-row items-center justify-between p-6 bg-brand-blue dark:bg-brand-blue rounded-2xl gap-4">
+                <div class="text-white dark:text-slate-900">
+                    <p class="text-xs uppercase tracking-widest font-bold opacity-60" style="">Sessió seleccionada</p>
+                    <p class="text-xl font-bold" style="">Dilluns 12 • 17:00h • Pista 1</p>
+                </div>
+                <button
+                    class="w-full md:w-auto px-10 py-4 bg-primary text-white font-bold rounded-xl hover:scale-105 transition-transform"
+                    style="">
+                    Reservar ara
+                </button>
+            </div>
+        </section>
+        <!-- Information Cards -->
+        <div class="grid md:grid-cols-2 gap-6 mt-12">
+            <div
+                class="bg-white dark:bg-slate-800 p-6 rounded-3xl border border-slate-100 dark:border-slate-700 flex gap-4 items-start">
+                <div class="bg-brand-blue/10 p-3 rounded-2xl">
+                    <span class="material-symbols-outlined text-brand-blue" style="">info</span>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-1" style="">Cancel·lacions</h4>
+                    <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed" style="">Pots cancel·lar la
+                        teva reserva fins a 24 hores abans de l'inici sense cap cost addicional.</p>
+                </div>
+            </div>
+            <div
+                class="bg-white dark:bg-slate-800 p-6 rounded-3xl border border-slate-100 dark:border-slate-700 flex gap-4 items-start">
+                <div class="bg-brand-blue/10 p-3 rounded-2xl">
+                    <span class="material-symbols-outlined text-brand-blue" style="">groups</span>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-1" style="">Sessions de 90 minuts</h4>
+                    <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed" style="">Totes les reserves
+                        tenen una durada estàndard de 1.5 hores per garantir el millor joc.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-white dark:bg-slate-900 mt-20 border-t border-slate-100 dark:border-slate-800 py-12">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+                <div>
+                    <div class="mb-4">
+                        <a href="detall_padel.html">
+                            <img alt="Pàdel Canyelles Logo" class="h-[60px] w-auto" src="Logo pàdel Canyelles_2.png" />
+                        </a>
+                    </div>
+                    <p class="text-slate-500 dark:text-slate-400 text-sm max-w-xs" style="">El teu centre de referència
+                        per a la pràctica de l'esport i el benestar a Canyelles.</p>
+                </div>
+                <div class="flex flex-col gap-2 text-sm">
+                    <p class="font-bold uppercase tracking-widest text-xs text-slate-400 mb-2" style="">Contacte</p>
+                    <a class="flex items-center gap-2 text-slate-600 dark:text-slate-300 hover:text-brand-blue-secondary transition-colors"
+                        href="tel:+34930000000" style="">
+                        <span class="material-symbols-outlined text-lg" style="">call</span>
+                        93 000 00 00
+                    </a>
+                    <a class="flex items-center gap-2 text-slate-600 dark:text-slate-300 hover:text-brand-blue-secondary transition-colors"
+                        href="mailto:info@canyellesesportiu.cat" style="">
+                        <span class="material-symbols-outlined text-lg" style="">mail</span>
+                        info@canyellesesportiu.cat
+                    </a>
+                    <div class="flex items-center gap-2 text-slate-600 dark:text-slate-300" style="">
+                        <span class="material-symbols-outlined text-lg" style="">location_on</span>
+                        C/ de l'Esport, s/n, 08811 Canyelles
+                    </div>
+                </div>
+            </div>
+            <div
+                class="mt-12 pt-8 border-t border-slate-100 dark:border-slate-800 flex flex-col md:flex-row justify-between text-xs text-slate-400 gap-4">
+                <p class="" style="">© 2026 Complex Esportiu Canyelles. Tots els drets reservats.</p>
+                <div class="flex gap-6">
+                    <a class="hover:underline" href="#" style="">Avís legal</a>
+                    <a class="hover:underline" href="#" style="">Privacitat</a>
+                    <a class="hover:underline" href="#" style="">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+
+<html lang="ca">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#80f20d",
+                        "background-light": "#f7f8f5",
+                        "background-dark": "#192210",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Lexend', sans-serif;
+        }
+
+        .sidebar-item-active {
+            background-color: rgba(128, 242, 13, 0.2);
+            border-left: 4px solid #80f20d;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100">
+    <div class="flex h-screen overflow-hidden">
+        <!-- Sidebar -->
+        <aside
+            class="w-64 flex-shrink-0 border-r border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 flex flex-col">
+            <div class="p-6 flex items-center gap-3">
+                <a href="index.html" class="flex items-center hover:opacity-80 transition-opacity">
+                    <img src="imago_complex_esportiu.png" alt="Logo Complex Esportiu"
+                        class="w-auto h-10 object-contain">
+                </a>
+                <div>
+                    <h1 class="text-sm font-bold leading-tight uppercase tracking-wider">Complex Esportiu</h1>
+                    <p class="text-xs text-primary font-semibold">Canyelles</p>
+                </div>
+            </div>
+            <nav class="flex-1 px-4 space-y-2 mt-4">
+                <a class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+                    href="area_personal.html">
+                    <span class="material-symbols-outlined text-slate-500">home</span>
+                    <span class="text-sm font-medium">Inici</span>
+                </a>
+                <a class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+                    href="area_personal_padel.html">
+                    <span class="material-symbols-outlined text-slate-500">sports_tennis</span>
+                    <span class="text-sm font-medium">Pàdel</span>
+                </a>
+                <a class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+                    href="horaris_gimnas.html">
+                    <span class="material-symbols-outlined text-slate-500">fitness_center</span>
+                    <span class="text-sm font-medium">Activitats</span>
+                </a>
+                <a class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+                    href="area_personal_reserves.html">
+                    <span class="material-symbols-outlined text-slate-500">calendar_month</span>
+                    <span class="text-sm font-medium">Les meves reserves</span>
+                </a>
+                <a class="flex items-center gap-3 px-3 py-2.5 rounded-lg sidebar-item-active text-slate-900 dark:text-white"
+                    href="area_personal_config.html">
+                    <span class="material-symbols-outlined text-primary">person</span>
+                    <span class="text-sm font-bold">Perfil</span>
+                </a>
+            </nav>
+            <div class="p-4 border-t border-slate-200 dark:border-slate-800">
+                <button
+                    class="flex items-center gap-3 px-3 py-2 text-sm text-slate-500 hover:text-red-500 transition-colors w-full">
+                    <span class="material-symbols-outlined">logout</span>
+                    <span>Tancar sessió</span>
+                </button>
+            </div>
+        </aside>
+        <!-- Main Content -->
+        <main class="flex-1 overflow-y-auto bg-background-light dark:bg-background-dark">
+            <!-- Header -->
+            <header
+                class="sticky top-0 z-10 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 px-8 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                    <button onclick="window.location.href='index.html'"
+                        class="p-1 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors mr-2 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-slate-500">arrow_back</span>
+                    </button>
+                    <span class="material-symbols-outlined text-primary">account_circle</span>
+                    <h2 class="text-xl font-bold tracking-tight">Informació Personal</h2>
+                </div>
+                <div class="flex items-center gap-4">
+                    <button class="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 relative">
+                        <span class="material-symbols-outlined">notifications</span>
+                        <span class="absolute top-2 right-2 w-2 h-2 bg-primary rounded-full"></span>
+                    </button>
+                    <div class="h-8 w-px bg-slate-200 dark:border-slate-800"></div>
+                    <div class="flex items-center gap-3">
+                        <div class="text-right hidden sm:block">
+                            <p class="text-xs font-bold">Joan Garcia</p>
+                            <p class="text-[10px] text-slate-500 uppercase tracking-tighter">Premium</p>
+                        </div>
+                        <div class="w-10 h-10 rounded-full bg-primary/20 border-2 border-primary overflow-hidden"
+                            data-alt="Portrait photo of Joan Garcia Marti"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAJvUzzZkKQkuHYGnnREWxH2pyNdVYQ7Ef8ypErpDVdvQo-Y_6jdwroTn_dXxXq0eeoBa-neMARcRPajsyoTn9XVU3oG86-ABm_3zWOAvSbOWtcb-uUwSIjqjVpEncl3uia4hOIwSWzJ2cxesAs_8avoX__SRSMNbULjVu4uMVofZCzZhDHYdlbgwZRkScYKOKsLikWJJZTiR-XmGQ0Mew0vmIOGNWvE-LRXyFlz04gK3aU-4kTsxwvLRNZnGLchpWVRX-I9AgYggIS'); background-size: cover;">
+                        </div>
+                    </div>
+                </div>
+            </header>
+            <div class="p-8 max-w-6xl mx-auto">
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                    <!-- Form Column -->
+                    <div class="lg:col-span-2 space-y-8">
+                        <!-- Profile Identity -->
+                        <div
+                            class="flex items-center gap-6 p-6 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm">
+                            <div class="relative group">
+                                <div class="w-24 h-24 rounded-full overflow-hidden border-4 border-primary/10"
+                                    data-alt="Large profile picture of Joan Garcia"
+                                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCKkH0NFALaAMepG6dYdQvBMCYkGISi74mr3xAMwBvn1doSfvnsQ-3ST6yiKQX46Aa_R4HPnBt_3HwbU6F3t2oUE-d1zOrLlmYSb0LG9IatN7bPSygCmPzg4tJKr_kywIycPBPVcTdwD2UKhjmgTThEPTkzmT9SXr9K63vZdJJpPs2TLCKG6P8ifGjNbQlApbk9k8gLdRacDEnJVcbq0LGr_X5uAknZCqhxK_mkmpHBn8ySnnIp_32pjxJfY0VqhhHKGUkfhtXHjXGS'); background-size: cover;">
+                                </div>
+                                <button
+                                    class="absolute bottom-0 right-0 p-1.5 bg-primary text-slate-900 rounded-full border-2 border-white dark:border-slate-900 shadow-lg">
+                                    <span class="material-symbols-outlined text-sm">photo_camera</span>
+                                </button>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold">Joan Garcia i Martí</h3>
+                                <p class="text-slate-500">Gestioneu les vostres dades personals i preferències</p>
+                            </div>
+                        </div>
+                        <!-- Form -->
+                        <div
+                            class="bg-white dark:bg-slate-900 p-8 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm">
+                            <form class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div class="space-y-2">
+                                    <label class="text-sm font-semibold text-slate-700 dark:text-slate-300">Nom</label>
+                                    <input
+                                        class="w-full px-4 py-3 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:ring-2 focus:ring-primary/50 focus:border-primary outline-none transition-all"
+                                        type="text" value="Joan" />
+                                </div>
+                                <div class="space-y-2">
+                                    <label
+                                        class="text-sm font-semibold text-slate-700 dark:text-slate-300">Cognoms</label>
+                                    <input
+                                        class="w-full px-4 py-3 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:ring-2 focus:ring-primary/50 focus:border-primary outline-none transition-all"
+                                        type="text" value="Garcia i Martí" />
+                                </div>
+                                <div class="space-y-2 md:col-span-2">
+                                    <label class="text-sm font-semibold text-slate-700 dark:text-slate-300">Correu
+                                        electrònic</label>
+                                    <input
+                                        class="w-full px-4 py-3 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:ring-2 focus:ring-primary/50 focus:border-primary outline-none transition-all"
+                                        type="email" value="joan.garcia@gmail.com" />
+                                </div>
+                                <div class="space-y-2">
+                                    <label
+                                        class="text-sm font-semibold text-slate-700 dark:text-slate-300">Telèfon</label>
+                                    <input
+                                        class="w-full px-4 py-3 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:ring-2 focus:ring-primary/50 focus:border-primary outline-none transition-all"
+                                        type="tel" value="+34 600 000 000" />
+                                </div>
+                                <div class="space-y-2">
+                                    <label class="text-sm font-semibold text-slate-700 dark:text-slate-300">Sexe</label>
+                                    <select
+                                        class="w-full px-4 py-3 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:ring-2 focus:ring-primary/50 focus:border-primary outline-none transition-all">
+                                        <option selected="">Home</option>
+                                        <option>Dona</option>
+                                        <option>Altre</option>
+                                        <option>Prefereixo no dir-ho</option>
+                                    </select>
+                                </div>
+                                <div class="space-y-2">
+                                    <label class="text-sm font-semibold text-slate-700 dark:text-slate-300">Data de
+                                        naixement</label>
+                                    <input
+                                        class="w-full px-4 py-3 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:ring-2 focus:ring-primary/50 focus:border-primary outline-none transition-all"
+                                        type="date" value="1985-05-15" />
+                                </div>
+                            </form>
+                        </div>
+                        <!-- Actions -->
+                        <div class="flex flex-wrap gap-4 pt-4">
+                            <button
+                                class="px-8 py-3 bg-primary text-slate-900 font-bold rounded-lg hover:shadow-lg hover:shadow-primary/20 transition-all">
+                                Guardar canvis
+                            </button>
+                            <button
+                                class="px-8 py-3 border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 font-bold rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 transition-all">
+                                Canviar contrasenya
+                            </button>
+                        </div>
+                    </div>
+                    <!-- Sidebar Column -->
+                    <div class="space-y-6">
+                        <!-- Membership Card -->
+                        <div class="bg-slate-900 dark:bg-black rounded-xl overflow-hidden shadow-xl text-white">
+                            <div class="p-1 bg-gradient-to-r from-primary to-lime-500"></div>
+                            <div class="p-6">
+                                <div class="flex justify-between items-start mb-8">
+                                    <div>
+                                        <h4 class="text-xs uppercase tracking-widest text-primary font-bold mb-1">Estat
+                                            de Soci</h4>
+                                        <p class="text-xl font-bold">Soci Premium</p>
+                                    </div>
+                                    <span class="material-symbols-outlined text-primary text-3xl">verified_user</span>
+                                </div>
+                                <div class="space-y-4">
+                                    <div class="flex justify-between text-sm">
+                                        <span class="text-slate-400">ID Usuari</span>
+                                        <span class="font-mono font-bold">#ES-2023-8492</span>
+                                    </div>
+                                    <div class="flex justify-between text-sm">
+                                        <span class="text-slate-400">Membre des de</span>
+                                        <span class="font-medium">12 de Gener, 2023</span>
+                                    </div>
+                                    <div class="pt-4 border-t border-slate-800 flex justify-between items-center">
+                                        <span class="text-xs uppercase font-bold text-slate-500">Status</span>
+                                        <span
+                                            class="px-3 py-1 bg-primary/20 text-primary text-xs font-bold rounded-full border border-primary/30">ACTIU</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Quick Links -->
+                        <div
+                            class="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm">
+                            <h4 class="font-bold mb-4">Més accions</h4>
+                            <div class="space-y-3">
+                                <a class="flex items-center justify-between p-3 rounded-lg bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors group"
+                                    href="#">
+                                    <div class="flex items-center gap-3">
+                                        <span class="material-symbols-outlined text-slate-500">receipt_long</span>
+                                        <span class="text-sm font-medium">Factures i pagaments</span>
+                                    </div>
+                                    <span
+                                        class="material-symbols-outlined text-slate-400 group-hover:text-primary text-sm">arrow_forward_ios</span>
+                                </a>
+                                <a class="flex items-center justify-between p-3 rounded-lg bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors group"
+                                    href="#">
+                                    <div class="flex items-center gap-3">
+                                        <span class="material-symbols-outlined text-slate-500">lock_reset</span>
+                                        <span class="text-sm font-medium">Privacitat</span>
+                                    </div>
+                                    <span
+                                        class="material-symbols-outlined text-slate-400 group-hover:text-primary text-sm">arrow_forward_ios</span>
+                                </a>
+                                <a class="flex items-center justify-between p-3 rounded-lg bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors group"
+                                    href="#">
+                                    <div class="flex items-center gap-3">
+                                        <span class="material-symbols-outlined text-slate-500">delete_forever</span>
+                                        <span class="text-sm font-medium text-red-500">Eliminar compte</span>
+                                    </div>
+                                    <span
+                                        class="material-symbols-outlined text-red-300 group-hover:text-red-500 text-sm">arrow_forward_ios</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#80f20d",
+                        "background-light": "#f7f8f5",
+                        "background-dark": "#192210",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Lexend', sans-serif;
+        }
+
+        .sidebar-item-active {
+            background-color: rgba(128, 242, 13, 0.2);
+            border-left: 4px solid #80f20d;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100">
+    <div class="flex h-screen overflow-hidden">
+        <aside
+            class="w-64 flex-shrink-0 border-r border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 flex flex-col">
+            <div class="p-6 flex items-center gap-3">
+                <a href="index.html" class="flex items-center hover:opacity-80 transition-opacity">
+                    <img src="imago_complex_esportiu.png" alt="Logo Complex Esportiu"
+                        class="w-auto h-10 object-contain">
+                </a>
+                <div>
+                    <h1 class="text-sm font-bold leading-tight uppercase tracking-wider">Complex Esportiu</h1>
+                    <p class="text-xs text-primary font-semibold">Canyelles</p>
+                </div>
+            </div>
+            <nav class="flex-1 px-4 space-y-2 mt-4">
+                <a class="flex items-center gap-3 px-3 py-2.5 rounded-lg sidebar-item-active text-slate-900 dark:text-white"
+                    href="area_personal.html">
+                    <span class="material-symbols-outlined text-primary">home</span>
+                    <span class="text-sm font-bold">Inici</span>
+                </a>
+                <a class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+                    href="area_personal_padel.html">
+                    <span class="material-symbols-outlined text-slate-500">sports_tennis</span>
+                    <span class="text-sm font-medium">Pàdel</span>
+                </a>
+                <a class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+                    href="horaris_gimnas.html">
+                    <span class="material-symbols-outlined text-slate-500">fitness_center</span>
+                    <span class="text-sm font-medium">Activitats</span>
+                </a>
+                <a class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+                    href="area_personal_reserves.html">
+                    <span class="material-symbols-outlined text-slate-500">calendar_month</span>
+                    <span class="text-sm font-medium">Les meves reserves</span>
+                </a>
+                <a class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+                    href="area_personal_config.html">
+                    <span class="material-symbols-outlined text-slate-500">person</span>
+                    <span class="text-sm font-medium">Perfil</span>
+                </a>
+            </nav>
+            <div class="p-4 border-t border-slate-200 dark:border-slate-800">
+                <button
+                    class="flex items-center gap-3 px-3 py-2 text-sm text-slate-500 hover:text-red-500 transition-colors w-full">
+                    <span class="material-symbols-outlined">logout</span>
+                    <span>Tancar sessió</span>
+                </button>
+            </div>
+        </aside>
+        <main class="flex-1 overflow-y-auto bg-background-light dark:bg-background-dark">
+            <header
+                class="sticky top-0 z-10 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 px-8 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                    <button onclick="window.location.href='index.html'"
+                        class="p-1 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors mr-2 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-slate-500">arrow_back</span>
+                    </button>
+                    <span class="material-symbols-outlined text-primary">dashboard</span>
+                    <h2 class="text-xl font-bold tracking-tight">El meu Panell</h2>
+                </div>
+                <div class="flex items-center gap-4">
+                    <button class="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 relative">
+                        <span class="material-symbols-outlined">notifications</span>
+                        <span class="absolute top-2 right-2 w-2 h-2 bg-primary rounded-full"></span>
+                    </button>
+                    <div class="h-8 w-px bg-slate-200 dark:border-slate-800"></div>
+                    <div class="flex items-center gap-3">
+                        <div class="text-right hidden sm:block">
+                            <p class="text-xs font-bold">Joan Garcia</p>
+                            <p class="text-[10px] text-slate-500 uppercase tracking-tighter">Premium</p>
+                        </div>
+                        <div class="w-10 h-10 rounded-full bg-primary/20 border-2 border-primary overflow-hidden"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAJvUzzZkKQkuHYGnnREWxH2pyNdVYQ7Ef8ypErpDVdvQo-Y_6jdwroTn_dXxXq0eeoBa-neMARcRPajsyoTn9XVU3oG86-ABm_3zWOAvSbOWtcb-uUwSIjqjVpEncl3uia4hOIwSWzJ2cxesAs_8avoX__SRSMNbULjVu4uMVofZCzZhDHYdlbgwZRkScYKOKsLikWJJZTiR-XmGQ0Mew0vmIOGNWvE-LRXyFlz04gK3aU-4kTsxwvLRNZnGLchpWVRX-I9AgYggIS'); background-size: cover;">
+                        </div>
+                    </div>
+                </div>
+            </header>
+            <div class="p-8 max-w-7xl mx-auto space-y-8">
+                <div
+                    class="relative overflow-hidden bg-slate-900 rounded-2xl p-8 text-white flex flex-col md:flex-row items-center gap-8 shadow-xl">
+                    <div class="relative z-10 flex-1">
+                        <h3 class="text-3xl font-bold mb-2">Hola, Joan! 👋</h3>
+                        <p class="text-slate-400 text-lg mb-6">Tens 2 activitats programades per avui. Estàs preparat
+                            per donar-ho tot?</p>
+                        <div class="flex gap-3">
+                            <button onclick="window.location.href='area_personal_padel.html'"
+                                class="px-5 py-2.5 bg-primary text-slate-900 font-bold rounded-lg hover:shadow-lg hover:shadow-primary/20 transition-all text-sm">Reserva
+                                una pista</button>
+                            <button onclick="window.location.href='horaris_gimnas.html'"
+                                class="px-5 py-2.5 bg-slate-800 text-white font-bold rounded-lg hover:bg-slate-700 transition-all text-sm">Veure
+                                horaris</button>
+                        </div>
+                    </div>
+                    <div class="relative z-10">
+                        <div class="w-32 h-32 rounded-2xl overflow-hidden border-4 border-primary/30 rotate-3 shadow-2xl"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCKkH0NFALaAMepG6dYdQvBMCYkGISi74mr3xAMwBvn1doSfvnsQ-3ST6yiKQX46Aa_R4HPnBt_3HwbU6F3t2oUE-d1zOrLlmYSb0LG9IatN7bPSygCmPzg4tJKr_kywIycPBPVcTdwD2UKhjmgTThEPTkzmT9SXr9K63vZdJJpPs2TLCKG6P8ifGjNbQlApbk9k8gLdRacDEnJVcbq0LGr_X5uAknZCqhxK_mkmpHBn8ySnnIp_32pjxJfY0VqhhHKGUkfhtXHjXGS'); background-size: cover;">
+                        </div>
+                    </div>
+                    <div class="absolute top-0 right-0 -mr-16 -mt-16 w-64 h-64 bg-primary/10 rounded-full blur-3xl">
+                    </div>
+                    <div class="absolute bottom-0 left-0 -ml-16 -mb-16 w-64 h-64 bg-primary/5 rounded-full blur-3xl">
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                    <div class="lg:col-span-2 space-y-8">
+                        <section>
+                            <div class="flex items-center justify-between mb-4">
+                                <h4 class="text-lg font-bold flex items-center gap-2">
+                                    <span class="material-symbols-outlined text-primary">calendar_today</span>
+                                    Les meves reserves
+                                </h4>
+                                <a class="text-xs font-bold text-primary uppercase tracking-wider hover:underline"
+                                    href="#">Veure-ho tot</a>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div
+                                    class="bg-white dark:bg-slate-900 p-5 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm group hover:border-primary/50 transition-all">
+                                    <div class="flex justify-between items-start mb-3">
+                                        <div
+                                            class="px-2 py-1 bg-primary/10 text-primary text-[10px] font-bold rounded uppercase">
+                                            Avui</div>
+                                        <span class="material-symbols-outlined text-slate-400 text-sm">more_vert</span>
+                                    </div>
+                                    <h5 class="font-bold text-slate-800 dark:text-white mb-1">Pista de Pàdel 3</h5>
+                                    <div class="space-y-2 text-sm text-slate-500">
+                                        <div class="flex items-center gap-2">
+                                            <span class="material-symbols-outlined text-xs">schedule</span>
+                                            <span>18:30 - 20:00</span>
+                                        </div>
+                                        <div class="flex items-center gap-2">
+                                            <span class="material-symbols-outlined text-xs">group</span>
+                                            <span>Partit Obert</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div
+                                    class="bg-white dark:bg-slate-900 p-5 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm group hover:border-primary/50 transition-all">
+                                    <div class="flex justify-between items-start mb-3">
+                                        <div
+                                            class="px-2 py-1 bg-slate-100 dark:bg-slate-800 text-slate-500 text-[10px] font-bold rounded uppercase">
+                                            Demà</div>
+                                        <span class="material-symbols-outlined text-slate-400 text-sm">more_vert</span>
+                                    </div>
+                                    <h5 class="font-bold text-slate-800 dark:text-white mb-1">CrossFit Avançat</h5>
+                                    <div class="space-y-2 text-sm text-slate-500">
+                                        <div class="flex items-center gap-2">
+                                            <span class="material-symbols-outlined text-xs">schedule</span>
+                                            <span>09:00 - 10:00</span>
+                                        </div>
+                                        <div class="flex items-center gap-2">
+                                            <span class="material-symbols-outlined text-xs">person</span>
+                                            <span>Monitor: Pol R.</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <section>
+                            <div class="flex items-center justify-between mb-4">
+                                <h4 class="text-lg font-bold flex items-center gap-2">
+                                    <span class="material-symbols-outlined text-primary">analytics</span>
+                                    Activitat de Pàdel
+                                </h4>
+                            </div>
+                            <div
+                                class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden">
+                                <div
+                                    class="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x border-slate-200 dark:border-slate-800">
+                                    <div class="p-6 text-center">
+                                        <p class="text-xs font-bold text-slate-400 uppercase mb-2">Partits Guanyats</p>
+                                        <p class="text-3xl font-bold text-primary">12</p>
+                                        <p class="text-[10px] text-slate-500 mt-1">+2 aquest mes</p>
+                                    </div>
+                                    <div class="p-6 text-center">
+                                        <p class="text-xs font-bold text-slate-400 uppercase mb-2">Nivell Actual</p>
+                                        <p class="text-3xl font-bold">3.5</p>
+                                        <p class="text-[10px] text-slate-500 mt-1">Intermig - Avançat</p>
+                                    </div>
+                                    <div class="p-6 text-center">
+                                        <p class="text-xs font-bold text-slate-400 uppercase mb-2">Hores Jugades</p>
+                                        <p class="text-3xl font-bold">48h</p>
+                                        <p class="text-[10px] text-slate-500 mt-1">Total temporada</p>
+                                    </div>
+                                </div>
+                                <div
+                                    class="p-6 bg-slate-50 dark:bg-slate-800/50 border-t border-slate-200 dark:border-slate-800">
+                                    <h5 class="text-sm font-bold mb-4">Pistes disponibles per avui</h5>
+                                    <div class="flex gap-3 overflow-x-auto pb-2 scrollbar-hide">
+                                        <button
+                                            class="px-4 py-2 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-lg text-xs font-medium hover:border-primary transition-colors whitespace-nowrap">20:00
+                                            - 21:30</button>
+                                        <button
+                                            class="px-4 py-2 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-lg text-xs font-medium hover:border-primary transition-colors whitespace-nowrap">21:00
+                                            - 22:30</button>
+                                        <button
+                                            class="px-4 py-2 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-lg text-xs font-medium hover:border-primary transition-colors whitespace-nowrap">21:30
+                                            - 23:00</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                    <div class="space-y-8">
+                        <div class="bg-slate-900 rounded-2xl overflow-hidden shadow-xl text-white">
+                            <div class="p-1 bg-gradient-to-r from-primary to-lime-500"></div>
+                            <div class="p-6">
+                                <div class="flex justify-between items-start mb-6">
+                                    <div>
+                                        <h4 class="text-xs uppercase tracking-widest text-primary font-bold mb-1">Estat
+                                            de Soci</h4>
+                                        <p class="text-xl font-bold">Soci Premium</p>
+                                    </div>
+                                    <span class="material-symbols-outlined text-primary text-3xl">verified_user</span>
+                                </div>
+                                <div class="space-y-3 mb-6">
+                                    <div class="flex justify-between text-xs">
+                                        <span class="text-slate-400">ID Usuari</span>
+                                        <span class="font-mono font-bold">#ES-2023-8492</span>
+                                    </div>
+                                    <div class="flex justify-between text-xs">
+                                        <span class="text-slate-400">Propera renovació</span>
+                                        <span class="font-medium text-primary">12 Gener, 2024</span>
+                                    </div>
+                                </div>
+                                <div class="pt-4 border-t border-slate-800 flex justify-between items-center">
+                                    <span
+                                        class="px-3 py-1 bg-primary/20 text-primary text-[10px] font-bold rounded-full border border-primary/30">ACTIU</span>
+                                    <button
+                                        class="text-xs text-slate-400 hover:text-white transition-colors underline decoration-primary/50 underline-offset-4">Gestionar
+                                        quota</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            class="bg-white dark:bg-slate-900 p-6 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm">
+                            <h4 class="font-bold mb-4 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary text-sm">auto_awesome</span>
+                                Sugerit per a tu
+                            </h4>
+                            <div class="space-y-4">
+                                <div class="flex items-center gap-4">
+                                    <div
+                                        class="w-12 h-12 rounded-lg bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-primary">
+                                        <span class="material-symbols-outlined">pool</span>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm font-bold">Taller de Natació</p>
+                                        <p class="text-[10px] text-slate-500">Dissabte, 10:00h</p>
+                                    </div>
+                                    <button class="ml-auto text-primary">
+                                        <span class="material-symbols-outlined">add_circle</span>
+                                    </button>
+                                </div>
+                                <div class="flex items-center gap-4">
+                                    <div
+                                        class="w-12 h-12 rounded-lg bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-primary">
+                                        <span class="material-symbols-outlined">self_improvement</span>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm font-bold">Ioga Matinal</p>
+                                        <p class="text-[10px] text-slate-500">Dilluns, 08:30h</p>
+                                    </div>
+                                    <button class="ml-auto text-primary">
+                                        <span class="material-symbols-outlined">add_circle</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+
+<html lang="ca">
+
+<head>
+    <link rel="icon" href="imago_complex_esportiu.png" />
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;display=swap" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#80f20d",
+                        "background-light": "#f7f8f5",
+                        "background-dark": "#192210",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <title>Admin Dashboard - Complex Esportiu Canyelles</title>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+    <div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden">
+        <div class="layout-container flex h-full grow flex-col">
+            <!-- Navigation Bar -->
+            <header
+                class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 px-6 py-3 lg:px-10">
+                <div class="flex items-center gap-8">
+                    <div class="flex items-center gap-3 text-primary">
+                        <div class="size-8 flex items-center justify-center bg-primary/20 rounded-lg">
+                            <span class="material-symbols-outlined text-primary">fitness_center</span>
+                        </div>
+                        <h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight">
+                            C.E. Canyelles</h2>
+                    </div>
+                    <div class="hidden md:flex">
+                        <label class="flex flex-col min-w-64 h-10">
+                            <div
+                                class="flex w-full flex-1 items-stretch rounded-lg h-full bg-slate-100 dark:bg-slate-800">
+                                <div class="text-slate-500 flex items-center justify-center pl-4">
+                                    <span class="material-symbols-outlined text-[20px]">search</span>
+                                </div>
+                                <input
+                                    class="form-input flex w-full min-w-0 flex-1 border-none bg-transparent focus:ring-0 text-sm font-normal placeholder:text-slate-500 px-2"
+                                    placeholder="Cercar activitats..." value="" />
+                            </div>
+                        </label>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4 lg:gap-8">
+                    <nav class="hidden lg:flex items-center gap-6">
+                        <a class="text-slate-600 dark:text-slate-400 hover:text-primary text-sm font-medium transition-colors"
+                            href="#">Inici</a>
+                        <a class="text-primary text-sm font-semibold border-b-2 border-primary pb-1"
+                            href="#">Activitats</a>
+                        <a class="text-slate-600 dark:text-slate-400 hover:text-primary text-sm font-medium transition-colors"
+                            href="#">Usuaris</a>
+                        <a class="text-slate-600 dark:text-slate-400 hover:text-primary text-sm font-medium transition-colors"
+                            href="#">Instal·lacions</a>
+                    </nav>
+                    <div class="flex gap-2">
+                        <button
+                            class="flex items-center justify-center rounded-lg size-10 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-primary/20 transition-colors">
+                            <span class="material-symbols-outlined text-[20px]">notifications</span>
+                        </button>
+                        <div
+                            class="bg-slate-200 dark:bg-slate-700 rounded-full size-10 overflow-hidden border border-slate-300 dark:border-slate-600">
+                            <img class="w-full h-full object-cover" data-alt="Perfil de l'administrador"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9AkXkiF0kKmoLerfWSJ9nwgCk0um5KaZ1VJAUvzkKZ1YCxDxK-xLpxSDoZd0PNSX2ihNj9vSrtkqRBHmi6pF854UVeOHbmWT6tDj0XY6oG4lV1QGJXHdun3i-folAU1YN-Za5ZNzf3VagKqPgHWtpJrLOxpbXTd0rSMbHQWwgpUXs5dkRq6nUunNaB_x7gGKJkToStpJLbBG-S9SSp9KHwy4HMeO7yC5G_Pl5Fh95hNniFUAt0w6x6jQD_oI8tsTOWsR3EGbpUPcZ" />
+                        </div>
+                        <button onclick="history.back()"
+                            class="flex items-center justify-center rounded-lg size-10 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-primary/20 transition-colors ml-2"
+                           >
+                            <span class="material-symbols-outlined text-[20px]">arrow_back</span>
+                        </button>
+                    </div>
+                </div>
+            </header>
+            <div class="flex flex-1 flex-col lg:flex-row">
+                <!-- Sidebar -->
+                <aside
+                    class="w-full lg:w-64 border-r border-slate-200 dark:border-slate-800 bg-white/50 dark:bg-slate-900/30 p-4 flex flex-col gap-6">
+                    <div>
+                        <p class="px-3 text-xs font-bold text-slate-400 uppercase tracking-widest mb-4">Administració
+                        </p>
+                        <nav class="flex flex-col gap-1">
+                            <a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+                                href="#">
+                                <span class="material-symbols-outlined text-[22px]">dashboard</span>
+                                <span class="text-sm font-medium">Tauler de control</span>
+                            </a>
+                            <a class="flex items-center gap-3 px-3 py-2.5 rounded-lg bg-primary/10 text-slate-900 dark:text-slate-100 border-l-4 border-primary"
+                                href="#">
+                                <span class="material-symbols-outlined text-[22px] text-primary">calendar_today</span>
+                                <span class="text-sm font-semibold">Gestió d'Activitats</span>
+                            </a>
+                            <a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+                                href="#">
+                                <span class="material-symbols-outlined text-[22px]">groups</span>
+                                <span class="text-sm font-medium">Monitoratge</span>
+                            </a>
+                            <a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+                                href="#">
+                                <span class="material-symbols-outlined text-[22px]">payments</span>
+                                <span class="text-sm font-medium">Subscripcions</span>
+                            </a>
+                        </nav>
+                    </div>
+                    <div class="mt-auto">
+                        <a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-500 hover:text-red-500 transition-colors"
+                            href="#">
+                            <span class="material-symbols-outlined text-[22px]">logout</span>
+                            <span class="text-sm font-medium">Tancar sessió</span>
+                        </a>
+                    </div>
+                </aside>
+                <!-- Main Content -->
+                <main class="flex-1 flex flex-col p-4 lg:p-8 gap-6 overflow-y-auto">
+                    <!-- Page Header -->
+                    <div class="flex flex-wrap items-end justify-between gap-4">
+                        <div class="flex flex-col gap-1">
+                            <h1 class="text-3xl font-black text-slate-900 dark:text-slate-100 tracking-tight">Gestió
+                                d'Activitats</h1>
+                            <p class="text-slate-500 dark:text-slate-400">Control d'horaris, sales i temàtiques del
+                                Complex Esportiu.</p>
+                        </div>
+                        <button
+                            class="flex items-center gap-2 px-6 py-2.5 bg-primary text-slate-900 rounded-lg font-bold text-sm shadow-sm hover:opacity-90 transition-opacity">
+                            <span class="material-symbols-outlined text-[20px]">add_circle</span>
+                            Nova Activitat
+                        </button>
+                    </div>
+                    <!-- Statistics Bar -->
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div
+                            class="bg-white dark:bg-slate-900 p-4 rounded-xl border border-slate-200 dark:border-slate-800 flex items-center gap-4">
+                            <div
+                                class="size-12 rounded-full bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center text-blue-600">
+                                <span class="material-symbols-outlined">event_available</span>
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold text-slate-400 uppercase tracking-tighter">Activitats Totals
+                                </p>
+                                <p class="text-xl font-bold">42</p>
+                            </div>
+                        </div>
+                        <div
+                            class="bg-white dark:bg-slate-900 p-4 rounded-xl border border-slate-200 dark:border-slate-800 flex items-center gap-4">
+                            <div
+                                class="size-12 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+                                <span
+                                    class="material-symbols-outlined text-slate-900 dark:text-primary">person_check</span>
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold text-slate-400 uppercase tracking-tighter">Monitors Actius
+                                </p>
+                                <p class="text-xl font-bold">12</p>
+                            </div>
+                        </div>
+                        <div
+                            class="bg-white dark:bg-slate-900 p-4 rounded-xl border border-slate-200 dark:border-slate-800 flex items-center gap-4">
+                            <div
+                                class="size-12 rounded-full bg-orange-100 dark:bg-orange-900/30 flex items-center justify-center text-orange-600">
+                                <span class="material-symbols-outlined">meeting_room</span>
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold text-slate-400 uppercase tracking-tighter">Ocupació Mitjana
+                                </p>
+                                <p class="text-xl font-bold">78%</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Filter Tabs -->
+                    <div class="border-b border-slate-200 dark:border-slate-800 flex gap-8">
+                        <button
+                            class="pb-3 border-b-2 border-primary text-slate-900 dark:text-slate-100 font-bold text-sm">Vista
+                            de Llista</button>
+                        <button
+                            class="pb-3 border-b-2 border-transparent text-slate-500 hover:text-slate-700 dark:hover:text-slate-300 font-medium text-sm transition-colors">Calendari
+                            Setmanal</button>
+                        <button
+                            class="pb-3 border-b-2 border-transparent text-slate-500 hover:text-slate-700 dark:hover:text-slate-300 font-medium text-sm transition-colors">Disponibilitat
+                            de Sala</button>
+                    </div>
+                    <!-- Data Table Container -->
+                    <div
+                        class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm">
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left border-collapse">
+                                <thead>
+                                    <tr
+                                        class="bg-slate-50 dark:bg-slate-800/50 border-b border-slate-200 dark:border-slate-800">
+                                        <th class="px-6 py-4 text-xs font-bold uppercase tracking-wider text-slate-500">
+                                            Activitat</th>
+                                        <th class="px-6 py-4 text-xs font-bold uppercase tracking-wider text-slate-500">
+                                            Temàtica</th>
+                                        <th class="px-6 py-4 text-xs font-bold uppercase tracking-wider text-slate-500">
+                                            Dia</th>
+                                        <th class="px-6 py-4 text-xs font-bold uppercase tracking-wider text-slate-500">
+                                            Horari</th>
+                                        <th class="px-6 py-4 text-xs font-bold uppercase tracking-wider text-slate-500">
+                                            Sala / Monitor</th>
+                                        <th
+                                            class="px-6 py-4 text-xs font-bold uppercase tracking-wider text-slate-500 text-right">
+                                            Accions</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+                                    <!-- Row 1 -->
+                                    <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition-colors">
+                                        <td class="px-6 py-4">
+                                            <div class="flex items-center gap-3">
+                                                <div
+                                                    class="size-8 rounded-lg bg-primary/20 flex items-center justify-center text-primary">
+                                                    <span
+                                                        class="material-symbols-outlined text-[18px] text-slate-900 dark:text-primary">self_care</span>
+                                                </div>
+                                                <span class="font-semibold text-sm">Ioga Flow</span>
+                                            </div>
+                                        </td>
+                                        <td class="px-6 py-4">
+                                            <span
+                                                class="px-2.5 py-1 rounded-full bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400 text-xs font-bold uppercase">Benestar</span>
+                                        </td>
+                                        <td class="px-6 py-4 text-sm text-slate-600 dark:text-slate-400">Dilluns</td>
+                                        <td class="px-6 py-4 text-sm font-medium">09:00 - 10:00</td>
+                                        <td class="px-6 py-4">
+                                            <div class="flex flex-col">
+                                                <span class="text-sm font-medium">Sala 1</span>
+                                                <span class="text-xs text-slate-400">Anna G.</span>
+                                            </div>
+                                        </td>
+                                        <td class="px-6 py-4 text-right">
+                                            <div class="flex justify-end gap-2">
+                                                <button
+                                                    class="p-2 text-slate-400 hover:text-primary hover:bg-primary/10 rounded-lg transition-all"
+                                                    title="Editar">
+                                                    <span class="material-symbols-outlined text-[20px]">edit</span>
+                                                </button>
+                                                <button
+                                                    class="p-2 text-slate-400 hover:text-red-500 hover:bg-red-50 dark:hover:bg-red-900/20 rounded-lg transition-all"
+                                                    title="Eliminar">
+                                                    <span class="material-symbols-outlined text-[20px]">delete</span>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <!-- Row 2 -->
+                                    <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition-colors">
+                                        <td class="px-6 py-4">
+                                            <div class="flex items-center gap-3">
+                                                <div
+                                                    class="size-8 rounded-lg bg-primary/20 flex items-center justify-center text-primary">
+                                                    <span
+                                                        class="material-symbols-outlined text-[18px] text-slate-900 dark:text-primary">directions_run</span>
+                                                </div>
+                                                <span class="font-semibold text-sm">Spinning HIIT</span>
+                                            </div>
+                                        </td>
+                                        <td class="px-6 py-4">
+                                            <span
+                                                class="px-2.5 py-1 rounded-full bg-red-100 dark:bg-red-900/30 text-red-700 dark:text-red-400 text-xs font-bold uppercase">Cardio</span>
+                                        </td>
+                                        <td class="px-6 py-4 text-sm text-slate-600 dark:text-slate-400">Dimarts</td>
+                                        <td class="px-6 py-4 text-sm font-medium">18:30 - 19:30</td>
+                                        <td class="px-6 py-4">
+                                            <div class="flex flex-col">
+                                                <span class="text-sm font-medium">Sala Ciclo</span>
+                                                <span class="text-xs text-slate-400">Marc V.</span>
+                                            </div>
+                                        </td>
+                                        <td class="px-6 py-4 text-right">
+                                            <div class="flex justify-end gap-2">
+                                                <button
+                                                    class="p-2 text-slate-400 hover:text-primary hover:bg-primary/10 rounded-lg transition-all"
+                                                    title="Editar">
+                                                    <span class="material-symbols-outlined text-[20px]">edit</span>
+                                                </button>
+                                                <button
+                                                    class="p-2 text-slate-400 hover:text-red-500 hover:bg-red-50 dark:hover:bg-red-900/20 rounded-lg transition-all"
+                                                    title="Eliminar">
+                                                    <span class="material-symbols-outlined text-[20px]">delete</span>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <!-- Row 3 -->
+                                    <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition-colors">
+                                        <td class="px-6 py-4">
+                                            <div class="flex items-center gap-3">
+                                                <div
+                                                    class="size-8 rounded-lg bg-primary/20 flex items-center justify-center text-primary">
+                                                    <span
+                                                        class="material-symbols-outlined text-[18px] text-slate-900 dark:text-primary">music_note</span>
+                                                </div>
+                                                <span class="font-semibold text-sm">Zumba Dance</span>
+                                            </div>
+                                        </td>
+                                        <td class="px-6 py-4">
+                                            <span
+                                                class="px-2.5 py-1 rounded-full bg-purple-100 dark:bg-purple-900/30 text-purple-700 dark:text-purple-400 text-xs font-bold uppercase">Ball</span>
+                                        </td>
+                                        <td class="px-6 py-4 text-sm text-slate-600 dark:text-slate-400">Dimecres</td>
+                                        <td class="px-6 py-4 text-sm font-medium">11:00 - 12:00</td>
+                                        <td class="px-6 py-4">
+                                            <div class="flex flex-col">
+                                                <span class="text-sm font-medium">Sala Poliv.</span>
+                                                <span class="text-xs text-slate-400">Laura R.</span>
+                                            </div>
+                                        </td>
+                                        <td class="px-6 py-4 text-right">
+                                            <div class="flex justify-end gap-2">
+                                                <button
+                                                    class="p-2 text-slate-400 hover:text-primary hover:bg-primary/10 rounded-lg transition-all"
+                                                    title="Editar">
+                                                    <span class="material-symbols-outlined text-[20px]">edit</span>
+                                                </button>
+                                                <button
+                                                    class="p-2 text-slate-400 hover:text-red-500 hover:bg-red-50 dark:hover:bg-red-900/20 rounded-lg transition-all"
+                                                    title="Eliminar">
+                                                    <span class="material-symbols-outlined text-[20px]">delete</span>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <!-- Row 4 -->
+                                    <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition-colors">
+                                        <td class="px-6 py-4">
+                                            <div class="flex items-center gap-3">
+                                                <div
+                                                    class="size-8 rounded-lg bg-primary/20 flex items-center justify-center text-primary">
+                                                    <span
+                                                        class="material-symbols-outlined text-[18px] text-slate-900 dark:text-primary">fitness_center</span>
+                                                </div>
+                                                <span class="font-semibold text-sm">Pilates Mat</span>
+                                            </div>
+                                        </td>
+                                        <td class="px-6 py-4">
+                                            <span
+                                                class="px-2.5 py-1 rounded-full bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-400 text-xs font-bold uppercase">Cos-Ment</span>
+                                        </td>
+                                        <td class="px-6 py-4 text-sm text-slate-600 dark:text-slate-400">Dijous</td>
+                                        <td class="px-6 py-4 text-sm font-medium">17:00 - 18:00</td>
+                                        <td class="px-6 py-4">
+                                            <div class="flex flex-col">
+                                                <span class="text-sm font-medium">Sala 2</span>
+                                                <span class="text-xs text-slate-400">Jordi S.</span>
+                                            </div>
+                                        </td>
+                                        <td class="px-6 py-4 text-right">
+                                            <div class="flex justify-end gap-2">
+                                                <button
+                                                    class="p-2 text-slate-400 hover:text-primary hover:bg-primary/10 rounded-lg transition-all"
+                                                    title="Editar">
+                                                    <span class="material-symbols-outlined text-[20px]">edit</span>
+                                                </button>
+                                                <button
+                                                    class="p-2 text-slate-400 hover:text-red-500 hover:bg-red-50 dark:hover:bg-red-900/20 rounded-lg transition-all"
+                                                    title="Eliminar">
+                                                    <span class="material-symbols-outlined text-[20px]">delete</span>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div
+                            class="bg-slate-50 dark:bg-slate-800/50 px-6 py-4 flex items-center justify-between border-t border-slate-200 dark:border-slate-800">
+                            <span class="text-sm text-slate-500">Mostrant 4 de 42 activitats</span>
+                            <div class="flex gap-2">
+                                <button
+                                    class="px-4 py-2 border border-slate-300 dark:border-slate-600 rounded-lg text-sm font-medium hover:bg-white dark:hover:bg-slate-700 transition-colors">Anterior</button>
+                                <button
+                                    class="px-4 py-2 border border-slate-300 dark:border-slate-600 rounded-lg text-sm font-medium hover:bg-white dark:hover:bg-slate-700 transition-colors">Següent</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Floating Action Help Card -->
+                    <div
+                        class="mt-4 p-6 bg-slate-900 dark:bg-primary text-white dark:text-slate-900 rounded-2xl flex flex-col md:flex-row items-center gap-6">
+                        <div class="flex-1 text-center md:text-left">
+                            <h3 class="text-xl font-bold">Consell de Gestió</h3>
+                            <p class="opacity-80 mt-1">Recorda revisar el calendari de manteniment de les sales abans de
+                                programar noves activitats de gran impacte.</p>
+                        </div>
+                        <button
+                            class="px-6 py-3 bg-primary text-slate-900 dark:bg-slate-900 dark:text-white rounded-xl font-bold text-sm hover:scale-105 transition-transform">
+                            Veure Calendari Sales
+                        </button>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

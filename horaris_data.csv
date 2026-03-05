@@ -1,0 +1,31 @@
+Dia,Data,Hora_Inici,Hora_Fi,Tipus_Classe,Sala,Monitor,Places
+Dilluns,02/03/2026,7:00,8:00,Spinning,Sala A,Marc,20
+Dilluns,03/03/2026,8:30,9:30,Ioga,Sala B,Laura,15
+Dilluns,04/03/2026,10:00,11:00,Pilates,Sala C,Jordi,12
+Dilluns,05/03/2026,12:30,13:30,Body Pump,Sala A,Anna,25
+Dilluns,06/03/2026,16:00,17:00,Zumba,Sala B,Pau,30
+Dilluns,07/03/2026,18:00,19:00,Crossfit,Sala C,Marc,10
+Dimarts,08/03/2026,7:30,8:30,Natació,Piscina,Sergi,8
+Dimarts,09/03/2026,9:00,10:00,GAP,Sala A,Laura,20
+Dimarts,10/03/2026,11:00,12:00,Ioga Suau,Sala B,Elena,15
+Dimarts,11/03/2026,14:00,15:00,Running,Pista,Andreu,18
+Dimarts,12/03/2026,17:30,18:30,Body Combat,Sala A,Anna,25
+Dimarts,13/03/2026,19:00,20:00,Estiraments,Sala C,Jordi,12
+Dimecres,14/03/2026,7:00,8:00,Zumba,Sala A,Pau,30
+Dimecres,15/03/2026,8:30,9:30,Spinning,Sala B,Marc,20
+Dimecres,16/03/2026,10:00,11:00,HIIT,Sala C,Laura,15
+Dimecres,17/03/2026,12:30,13:30,Pilates,Sala A,Jordi,12
+Dimecres,18/03/2026,16:00,17:00,Body Pump,Sala B,Anna,25
+Dimecres,19/03/2026,18:00,19:00,Ioga Flow,Sala C,Pau,15
+Dijous,20/03/2026,7:30,8:30,Crossfit,Sala A,Marc,10
+Dijous,21/03/2026,9:00,10:00,Natació,Piscina,Sergi,8
+Dijous,22/03/2026,11:00,12:00,GAP,Sala B,Laura,20
+Dijous,23/03/2026,14:00,15:00,Ioga,Sala C,Elena,15
+Dijous,24/03/2026,17:30,18:30,Spinning,Sala A,Andreu,20
+Dijous,25/03/2026,19:00,20:00,Running,Pista,Anna,18
+Divendres,26/03/2026,7:00,8:00,Pilates,Sala B,Jordi,12
+Divendres,27/03/2026,8:30,9:30,Body Combat,Sala C,Pau,25
+Divendres,28/03/2026,10:00,11:00,Zumba,Sala A,Marc,30
+Divendres,29/03/2026,12:30,13:30,Estiraments,Sala B,Laura,12
+Dissabte,30/03/2026,9:00,10:30,Taller de Ioga,Sala C,Elena,10
+Diumenge,31/03/2026,10:00,11:00,Aquagym,Piscina,Sergi,15

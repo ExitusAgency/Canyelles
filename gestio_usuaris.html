@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+
+<html lang="ca">
+
+<head>
+  <link rel="icon" href="imago_complex_esportiu.png" />
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#80f20d",
+            "background-light": "#f7f8f5",
+            "background-dark": "#192210",
+          },
+          fontFamily: {
+            "display": ["Lexend"]
+          },
+          borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+        },
+      },
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Lexend', sans-serif;
+    }
+
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+  <div class="flex h-screen overflow-hidden">
+    <!-- Sidebar -->
+    <aside
+      class="w-64 flex-shrink-0 border-r border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 flex flex-col">
+      <div class="p-6 flex items-center gap-3">
+        <div class="size-8 bg-primary rounded-lg flex items-center justify-center text-background-dark">
+          <span class="material-symbols-outlined text-xl font-bold">exercise</span>
+        </div>
+        <h1 class="font-bold text-lg leading-tight">Canyelles<br /><span class="text-primary">Esports</span></h1>
+      </div>
+      <nav class="flex-1 px-4 space-y-2 mt-4">
+        <a class="flex items-center gap-3 px-4 py-3 rounded-xl bg-primary/10 text-slate-900 dark:text-slate-100 font-semibold border-l-4 border-primary"
+          href="#">
+          <span class="material-symbols-outlined text-primary">group</span>
+          <span>Usuaris</span>
+        </a>
+        <a class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+          href="#">
+          <span class="material-symbols-outlined">calendar_today</span>
+          <span>Activitats</span>
+        </a>
+        <a class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+          href="#">
+          <span class="material-symbols-outlined">payments</span>
+          <span>Pagaments</span>
+        </a>
+        <a class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+          href="#">
+          <span class="material-symbols-outlined">analytics</span>
+          <span>Estadístiques</span>
+        </a>
+      </nav>
+      <div class="p-4 border-t border-slate-200 dark:border-slate-800">
+        <div class="flex items-center gap-3 p-2">
+          <div class="size-10 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
+            <img class="w-full h-full object-cover" data-alt="Perfil de l'administrador del sistema"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWneiI1IIl89eP_deRJaL73-tEO9w5u-eNS-lYKoIOpJG0UF6LWp9iEKSy17qOWSxMu_vPvibkX9En0Z0Za9whHYEw82hL90FuC2OMYzZOr3j0jTZNX2X4zyIXv01eV-EfM9KKsFovjuF6g28qplu7XVXPE5Clht-c7jRSRm0mP7HuHZc32ajWuxa_8-SHKl1dwT4XdM8fltFaVTnrEnUqXWNGu9lOc9J51HjBSC4RgdkfNY2Ng7d0hL5cnSz8ofVJJ0TChxvvf3-_" />
+          </div>
+          <div class="flex-1 min-w-0">
+            <p class="text-sm font-semibold truncate">Admin Panel</p>
+            <p class="text-xs text-slate-500 truncate">admin@canyelles.cat</p>
+          </div>
+          <button class="text-slate-400 hover:text-primary">
+            <span class="material-symbols-outlined">settings</span>
+          </button>
+        </div>
+      </div>
+    </aside>
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col overflow-auto bg-slate-50/50 dark:bg-background-dark/50">
+      <!-- Header -->
+      <header
+        class="h-16 border-b border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 flex items-center justify-between px-8 sticky top-0 z-10">
+        <div class="flex items-center gap-4 flex-1 max-w-xl">
+          <div class="relative w-full">
+            <span
+              class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400">search</span>
+            <input
+              class="w-full pl-10 pr-4 py-2 bg-slate-100 dark:bg-slate-800 border-none rounded-lg focus:ring-2 focus:ring-primary text-sm"
+              placeholder="Cerca usuaris per nom, email o DNI..." type="text" />
+          </div>
+        </div>
+        <div class="flex items-center gap-4">
+          <button class="relative p-2 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg">
+            <span class="material-symbols-outlined">notifications</span>
+            <span
+              class="absolute top-2 right-2 size-2 bg-primary rounded-full border-2 border-white dark:border-slate-900"></span>
+          </button>
+          <div class="h-6 w-px bg-slate-200 dark:border-slate-800"></div>
+          <button
+            class="flex items-center gap-2 bg-primary hover:bg-primary/90 text-background-dark px-4 py-2 rounded-lg text-sm font-bold transition-all">
+            <span class="material-symbols-outlined">person_add</span>
+            <span>Nou Usuari</span>
+          </button>
+          <button onclick="history.back()"
+            class="flex items-center justify-center rounded-lg h-9 w-9 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-primary/20 transition-colors ml-2"
+           >
+            <span class="material-symbols-outlined text-[20px]">arrow_back</span>
+          </button>
+        </div>
+      </header>
+      <!-- Content -->
+      <div class="p-8">
+        <div class="mb-8">
+          <h2 class="text-2xl font-bold tracking-tight">Gestió d'Usuaris</h2>
+          <p class="text-slate-500 dark:text-slate-400">Administra els clients actius i el seu estat de subscripció.</p>
+        </div>
+        <!-- Stats Overview -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
+          <div class="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800">
+            <p class="text-sm text-slate-500 mb-1">Total Usuaris</p>
+            <p class="text-3xl font-bold">1,284</p>
+          </div>
+          <div class="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800">
+            <p class="text-sm text-slate-500 mb-1">Actius</p>
+            <p class="text-3xl font-bold text-primary">1,102</p>
+          </div>
+          <div class="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800">
+            <p class="text-sm text-slate-500 mb-1">Noves Baixes</p>
+            <p class="text-3xl font-bold text-red-500">12</p>
+          </div>
+          <div class="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800">
+            <p class="text-sm text-slate-500 mb-1">Aforament Actual</p>
+            <p class="text-3xl font-bold">42%</p>
+          </div>
+        </div>
+        <!-- Table Section -->
+        <div
+          class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden">
+          <div
+            class="p-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between bg-slate-50/50 dark:bg-slate-800/50">
+            <div class="flex gap-2">
+              <button
+                class="px-4 py-2 text-sm font-medium rounded-lg bg-white dark:bg-slate-700 shadow-sm border border-slate-200 dark:border-slate-600">Tots</button>
+              <button
+                class="px-4 py-2 text-sm font-medium rounded-lg text-slate-500 hover:bg-white dark:hover:bg-slate-700 transition-all">Actius</button>
+              <button
+                class="px-4 py-2 text-sm font-medium rounded-lg text-slate-500 hover:bg-white dark:hover:bg-slate-700 transition-all">Inactius</button>
+            </div>
+            <button
+              class="flex items-center gap-2 text-sm font-medium text-slate-600 dark:text-slate-400 px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">
+              <span class="material-symbols-outlined text-sm">filter_list</span>
+              Filtres avançats
+            </button>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="text-slate-500 dark:text-slate-400 text-sm border-b border-slate-100 dark:border-slate-800">
+                  <th class="px-6 py-4 font-medium">Nom Usuari</th>
+                  <th class="px-6 py-4 font-medium">Correu electrònic</th>
+                  <th class="px-6 py-4 font-medium">Tipus de Quota</th>
+                  <th class="px-6 py-4 font-medium">Estat</th>
+                  <th class="px-6 py-4 font-medium">Últim Accés</th>
+                  <th class="px-6 py-4 font-medium text-right">Accions</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+                <!-- Row 1 -->
+                <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/40 transition-colors">
+                  <td class="px-6 py-4">
+                    <div class="flex items-center gap-3">
+                      <div
+                        class="size-8 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold text-xs uppercase">
+                        JG</div>
+                      <span class="font-medium">Joan Garcia</span>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4 text-slate-600 dark:text-slate-400">joan.garcia@email.com</td>
+                  <td class="px-6 py-4">
+                    <span
+                      class="px-3 py-1 rounded-full text-xs font-semibold bg-primary/10 text-slate-800 dark:text-slate-200 border border-primary/20">Premium</span>
+                  </td>
+                  <td class="px-6 py-4">
+                    <div class="flex items-center gap-1.5 text-primary">
+                      <span class="size-2 rounded-full bg-primary"></span>
+                      <span class="text-sm font-medium">Actiu</span>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4 text-slate-500 text-sm">Avui, 09:15h</td>
+                  <td class="px-6 py-4 text-right">
+                    <div class="flex justify-end gap-2">
+                      <button class="p-2 text-slate-400 hover:text-primary transition-colors" title="Editar perfil">
+                        <span class="material-symbols-outlined text-[20px]">edit</span>
+                      </button>
+                      <button class="p-2 text-slate-400 hover:text-primary transition-colors" title="Canviar estat">
+                        <span class="material-symbols-outlined text-[20px]">sync_alt</span>
+                      </button>
+                      <button class="p-2 text-slate-400 hover:text-primary transition-colors" title="Veure historial">
+                        <span class="material-symbols-outlined text-[20px]">history</span>
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+                <!-- Row 2 -->
+                <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/40 transition-colors">
+                  <td class="px-6 py-4">
+                    <div class="flex items-center gap-3">
+                      <div
+                        class="size-8 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold text-xs uppercase">
+                        MR</div>
+                      <span class="font-medium">Marta Rovira</span>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4 text-slate-600 dark:text-slate-400">marta.r@email.com</td>
+                  <td class="px-6 py-4">
+                    <span
+                      class="px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-700">Estàndard</span>
+                  </td>
+                  <td class="px-6 py-4">
+                    <div class="flex items-center gap-1.5 text-primary">
+                      <span class="size-2 rounded-full bg-primary"></span>
+                      <span class="text-sm font-medium">Actiu</span>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4 text-slate-500 text-sm">Ahir, 18:30h</td>
+                  <td class="px-6 py-4 text-right">
+                    <div class="flex justify-end gap-2">
+                      <button class="p-2 text-slate-400 hover:text-primary"><span
+                          class="material-symbols-outlined text-[20px]">edit</span></button>
+                      <button class="p-2 text-slate-400 hover:text-primary"><span
+                          class="material-symbols-outlined text-[20px]">sync_alt</span></button>
+                      <button class="p-2 text-slate-400 hover:text-primary"><span
+                          class="material-symbols-outlined text-[20px]">history</span></button>
+                    </div>
+                  </td>
+                </tr>
+                <!-- Row 3 -->
+                <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/40 transition-colors">
+                  <td class="px-6 py-4">
+                    <div class="flex items-center gap-3">
+                      <div
+                        class="size-8 rounded-full bg-slate-200 dark:bg-slate-700 flex items-center justify-center text-slate-500 font-bold text-xs uppercase">
+                        PS</div>
+                      <span class="font-medium">Pere Soler</span>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4 text-slate-600 dark:text-slate-400">psoler@email.com</td>
+                  <td class="px-6 py-4">
+                    <span
+                      class="px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-700">Matins</span>
+                  </td>
+                  <td class="px-6 py-4">
+                    <div class="flex items-center gap-1.5 text-slate-400">
+                      <span class="size-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+                      <span class="text-sm font-medium">Inactiu</span>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4 text-slate-500 text-sm">15/10/2023</td>
+                  <td class="px-6 py-4 text-right">
+                    <div class="flex justify-end gap-2">
+                      <button class="p-2 text-slate-400 hover:text-primary"><span
+                          class="material-symbols-outlined text-[20px]">edit</span></button>
+                      <button class="p-2 text-slate-400 hover:text-primary"><span
+                          class="material-symbols-outlined text-[20px]">sync_alt</span></button>
+                      <button class="p-2 text-slate-400 hover:text-primary"><span
+                          class="material-symbols-outlined text-[20px]">history</span></button>
+                    </div>
+                  </td>
+                </tr>
+                <!-- Row 4 -->
+                <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/40 transition-colors">
+                  <td class="px-6 py-4">
+                    <div class="flex items-center gap-3">
+                      <div
+                        class="size-8 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold text-xs uppercase">
+                        LF</div>
+                      <span class="font-medium">Laia Font</span>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4 text-slate-600 dark:text-slate-400">lfont@email.com</td>
+                  <td class="px-6 py-4">
+                    <span
+                      class="px-3 py-1 rounded-full text-xs font-semibold bg-primary/10 text-slate-800 dark:text-slate-200 border border-primary/20">Premium</span>
+                  </td>
+                  <td class="px-6 py-4">
+                    <div class="flex items-center gap-1.5 text-primary">
+                      <span class="size-2 rounded-full bg-primary"></span>
+                      <span class="text-sm font-medium">Actiu</span>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4 text-slate-500 text-sm">Fa 2 hores</td>
+                  <td class="px-6 py-4 text-right">
+                    <div class="flex justify-end gap-2">
+                      <button class="p-2 text-slate-400 hover:text-primary"><span
+                          class="material-symbols-outlined text-[20px]">edit</span></button>
+                      <button class="p-2 text-slate-400 hover:text-primary"><span
+                          class="material-symbols-outlined text-[20px]">sync_alt</span></button>
+                      <button class="p-2 text-slate-400 hover:text-primary"><span
+                          class="material-symbols-outlined text-[20px]">history</span></button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="p-6 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between">
+            <p class="text-sm text-slate-500">Mostrant 4 de 1.284 usuaris</p>
+            <div class="flex gap-2">
+              <button
+                class="px-3 py-1 border border-slate-200 dark:border-slate-700 rounded-lg text-sm disabled:opacity-50"
+                disabled="">Anterior</button>
+              <button class="px-3 py-1 bg-primary text-background-dark font-bold rounded-lg text-sm">1</button>
+              <button class="px-3 py-1 border border-slate-200 dark:border-slate-700 rounded-lg text-sm">2</button>
+              <button class="px-3 py-1 border border-slate-200 dark:border-slate-700 rounded-lg text-sm">3</button>
+              <button
+                class="px-3 py-1 border border-slate-200 dark:border-slate-700 rounded-lg text-sm">Següent</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+
+</html>
